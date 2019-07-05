@@ -11,7 +11,7 @@ This year's workshop entitled "One of the easiest ways of practicing
 relaxation, meditation and prayer at the same time"
 (in [Keszthely](https://en.wikipedia.org/wiki/Keszthely), 
 July 2019) is unfortunately held only in Hungarian.
-Click [here](...) for the full Hungarian-language description.
+Click [[here|3-in-1]] for the full Hungarian-language description.
 
 With the approval of the camp organizers and at the satisfaction of the
 workshop participants, Greg held
@@ -26,13 +26,13 @@ that the group members had received before they decided to participate):
 * high-level emotional vulnerability/interpersonal reactivity soothed
 with "non-violent" self-talk along the lines of Marshall Rosenberg's
 [NVC](https://en.wikipedia.org/wiki/Nonviolent_Communication):
-Self-talk in NVC for HSPs.
+[[Self-talk in NVC for HSPs|nvc4hsp]].
 
 * spirituality á la an outstanding Western representative of the
 interfaith movement:
-["Today Is a Gift" -- Video watching conversational meetup](...);
+[["Today Is a Gift" -- Video watching conversational meetup|today is a gift]];
 
-I am grateful for your attention.
+I am [grateful](https://www.gratefullness.org]] for your attention.
 
 You too have a grateful day! :-)
 
