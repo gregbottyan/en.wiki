@@ -32,7 +32,7 @@ with "non-violent" self-talk along the lines of Marshall Rosenberg's
 interfaith movement:
 [["Today Is a Gift" -- Video watching conversational meetup|today is a gift]];
 
-I am [grateful](https://www.gratefullness.org]] for your attention.
+I am [grateful](https://www.gratefullness.org) for your attention.
 
 You too have a grateful day! :-)
 
