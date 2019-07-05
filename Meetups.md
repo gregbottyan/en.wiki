@@ -16,7 +16,7 @@ Click [here](...) for the full Hungarian-language description.
 With the approval of the camp organizers and at the satisfaction of the
 workshop participants, Greg held
 the [Révfülöp](https://en.wikipedia.org/wiki/Révfülöp) (2017) and
-the [Tata](https://en.wikipedia.org/wiki/Tata) (2018)
+the [Tata](https://en.wikipedia.org/wiki/Tata,_Hungary) (2018)
 workshops both in English and in Hungarian.
 
 The topics and titles of the meetups from the last two years have been
